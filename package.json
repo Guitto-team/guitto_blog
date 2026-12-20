@@ -44,5 +44,9 @@
   },
   "engines": {
     "node": ">=20.9.0"
+  },
+  "resolutions": {
+    "tar@npm:^7.5.4": "^8.0.2",
+    "minimatch@npm:^10.2.2": "^11.0.8"
   }
 }
